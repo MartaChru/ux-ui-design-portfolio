@@ -14,7 +14,7 @@ A mobile application interface concept for ordering specialty coffee and dessert
 * **Typography:** *Nunito* and *Poppins* for clean readability and friendly hierarchy.
 * **Brand Mark:** Minimalist custom coffee cup emblem.
 
-![Moodboard](./moodboard.jpg)
+![Moodboard](./moodboard.png)
 
 ---
 
@@ -30,7 +30,7 @@ The user flow splits into **In Coffee** (dine-in ordering with table number inpu
 
 Structural layout screens focusing on information architecture, navigation patterns, and element placement prior to applying final colors and photography.
 
-![Wireframes](./wireframes.png)
+![Wireframes](./wireframes/.png)
 
 ---
 
@@ -38,4 +38,4 @@ Structural layout screens focusing on information architecture, navigation patte
 
 Complete visual interface covering onboarding (*Take Out* / *In Coffee*), registration and social login, drink and dessert categories, product details (*Ice Coffee Latte*), SMS verification, payment options, table/time selection, order confirmation, and user profile editing.
 
-![Final UI Screens](./ui-screens.jpg)
+![Final UI Screens](./ui-screens/.png)
